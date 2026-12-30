@@ -1,0 +1,25 @@
+Original sample questions for demonstrating ExamPrep.
+Convert to the provided CSV or XLSX template before bulk importing.
+These are not official certification questions.
+
+Question ID: DEMO-001
+Domain: Information Systems Auditing Process
+Question: A team records control test results but cannot identify who performed the tests. What improvement would best strengthen accountability?
+A. Save the results as images
+B. Require named testers and dated evidence
+C. Increase the number of control tests
+D. Remove the result history
+Correct Answer: B
+Explanation: Identifying the tester and recording when the work occurred provides accountability and traceability.
+Difficulty: Easy
+
+Question ID: DEMO-002
+Domain: Protection of Information Assets
+Question: An internal application allows employees to access documents unrelated to their role. Which improvement most directly reduces the exposure?
+A. Increase the server capacity
+B. Change the application's color scheme
+C. Enforce access rules based on job responsibilities
+D. Compress the documents
+Correct Answer: C
+Explanation: Role-based access limits users to information needed for their authorized responsibilities.
+Difficulty: Easy
